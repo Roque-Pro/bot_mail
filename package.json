@@ -1,0 +1,18 @@
+{
+  "name": "mail_bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mailparser": "^3.7.4",
+    "node-imap": "^0.9.6",
+    "pdf-parse": "^1.1.1"
+  }
+}
